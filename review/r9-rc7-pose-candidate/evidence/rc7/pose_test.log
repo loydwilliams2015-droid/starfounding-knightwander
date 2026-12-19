@@ -1,0 +1,38 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS: authored texture dimensions 0
+PASS: art alpha foot and width bounds 0
+PASS: terminal visible height respects collider 0
+PASS: authored texture dimensions 1
+PASS: art alpha foot and width bounds 1
+PASS: authored texture dimensions 2
+PASS: art alpha foot and width bounds 2
+PASS: authored texture dimensions 3
+PASS: art alpha foot and width bounds 3
+PASS: terminal visible height respects collider 3
+PASS: authored pose selected 0
+PASS: fixed foot anchor and native scale
+PASS: inherited facing and location
+PASS: only candidate visible; original source intact
+PASS: stationary pose does not reassign texture
+PASS: authored pose selected 3
+PASS: fixed foot anchor and native scale
+PASS: inherited facing and location
+PASS: only candidate visible; original source intact
+PASS: all four independent poses during actual crouch
+PASS: inherited physical crouch unchanged
+PASS: actual left input mirrors candidate
+PASS: actual right input mirrors candidate
+PASS: real low arch blocks standing
+PASS: authored pose selected 3
+PASS: fixed foot anchor and native scale
+PASS: inherited facing and location
+PASS: only candidate visible; original source intact
+PASS: standing recovers outside arch
+PASS: authored pose selected 0
+PASS: fixed foot anchor and native scale
+PASS: inherited facing and location
+PASS: only candidate visible; original source intact
+PASS: camera authority unchanged
+PASS: incumbent scene remains independent and original
+RC7_POSE_RESULT checks=35 failures=0

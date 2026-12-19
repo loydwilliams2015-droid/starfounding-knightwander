@@ -1,0 +1,73 @@
+{
+  "scope": "Original candidate artwork; not approved production source; no existing sprite pixels read",
+  "anchor": "bottom-center",
+  "sequence": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3
+  ],
+  "frames": [
+    {
+      "pose": "standing",
+      "size": [
+        64,
+        128
+      ],
+      "occupied_bounds": [
+        6,
+        8,
+        59,
+        128
+      ],
+      "sha256": "875f3e876cd71cc4cd37471a659837da60543941fcb2a6799d7fe8d73f82d3f5"
+    },
+    {
+      "pose": "settling",
+      "size": [
+        64,
+        112
+      ],
+      "occupied_bounds": [
+        6,
+        8,
+        58,
+        112
+      ],
+      "sha256": "0154ed4df375143e7c534dcf336d2ef11ef4f13561c776cb33d35219f68dc134"
+    },
+    {
+      "pose": "compression",
+      "size": [
+        64,
+        94
+      ],
+      "occupied_bounds": [
+        6,
+        9,
+        59,
+        94
+      ],
+      "sha256": "ebd37ff5ac55240c507f2512933d51d5590b1388522061dd0b4085a3f5dce124"
+    },
+    {
+      "pose": "crouching",
+      "size": [
+        64,
+        80
+      ],
+      "occupied_bounds": [
+        6,
+        13,
+        59,
+        80
+      ],
+      "sha256": "fe251f14fff180e622c31b4227796fcc54bf3505f1261b58ed61553615c1f659"
+    }
+  ],
+  "atlas_sha256": "44bdb4ac0addb4d718b9039ade6d37ff22b059d481bde08f634b758b6ae5285d"
+}
