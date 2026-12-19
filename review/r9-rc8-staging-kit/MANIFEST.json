@@ -1,0 +1,165 @@
+{
+  "status": "private staging builder; no PCK or S33 archive in this kit",
+  "pack_route_assertions": 1548,
+  "inventory_assertions": 20,
+  "negative_gates": 3,
+  "independent_rebuild_smoke_assertions": 192,
+  "standalone_export": "blocked, missing templates",
+  "files": [
+    {
+      "path": "BUILD_PRIVATE_PACK.sh",
+      "bytes": 1677,
+      "sha256": "fa3ce724ae1d289d1b5020cab112e0a71a013d67216b6a6668a8ce9412c2120f"
+    },
+    {
+      "path": "RC8_DECISION_LEDGER.md",
+      "bytes": 1517,
+      "sha256": "01daaef058b280dd0380a99fbdba31f8099f47f93c1fdeb6d448379770024648"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4089,
+      "sha256": "68c707b4fb7ccb891768f938961fdefc4d80ed6e383eb87d55cdba4340f63314"
+    },
+    {
+      "path": "RUN_PACK_REVIEW.sh",
+      "bytes": 1130,
+      "sha256": "a85dc519501e6de99594e777c61e11a61f85d49a6f913fa98b9a467b526855b1"
+    },
+    {
+      "path": "SK_R9_RC7_pose_candidate.zip",
+      "bytes": 587738,
+      "sha256": "4cdb27a1ebfe96f3253fe3a7cac6b3dbfc2234c96a75b0cd6aad2a65a87ff25a"
+    },
+    {
+      "path": "evidence/RC8_STAGE_MANIFEST.json",
+      "bytes": 11311,
+      "sha256": "d3be9823e7e17acc55b3ae41584f8e70ae5026a19b5c9a528a513ba407236354"
+    },
+    {
+      "path": "evidence/export_pack.log",
+      "bytes": 9749,
+      "sha256": "0a2c1fd91c8e7896467d2f11390b0c7ce46d7a59beaad4e79aa3e041d6f70275"
+    },
+    {
+      "path": "evidence/import.log",
+      "bytes": 7108,
+      "sha256": "451b8ba3f26cd5e6da5780400a81600506dc5624c2ce60ddcffa7562e42cf8a6"
+    },
+    {
+      "path": "evidence/pack_boot.log",
+      "bytes": 73,
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e"
+    },
+    {
+      "path": "evidence/pack_inventory.log",
+      "bytes": 1381,
+      "sha256": "fe4001e50f4c4a639ca5929c42687fa50bad947104e3bfa9bb8e3ffea5c598ed"
+    },
+    {
+      "path": "evidence/pack_route_169_0.log",
+      "bytes": 9016,
+      "sha256": "abb588ad9b59be6dad10545ac01dfdc1e5cfa8da5c05927b31a2e26f9666f10c"
+    },
+    {
+      "path": "evidence/pack_route_169_1.log",
+      "bytes": 8970,
+      "sha256": "c52741dff9f2584786061aee15f4a9d9b04b1d6546ba07a165364fba9af4c4d0"
+    },
+    {
+      "path": "evidence/pack_route_169_2.log",
+      "bytes": 8946,
+      "sha256": "997f2390676c49c4980930f7daa1b68e40098bc75b1bb1c2bdc095f32b202a6f"
+    },
+    {
+      "path": "evidence/pack_route_219_0.log",
+      "bytes": 9016,
+      "sha256": "abb588ad9b59be6dad10545ac01dfdc1e5cfa8da5c05927b31a2e26f9666f10c"
+    },
+    {
+      "path": "evidence/pack_route_219_1.log",
+      "bytes": 8970,
+      "sha256": "c52741dff9f2584786061aee15f4a9d9b04b1d6546ba07a165364fba9af4c4d0"
+    },
+    {
+      "path": "evidence/pack_route_219_2.log",
+      "bytes": 8946,
+      "sha256": "997f2390676c49c4980930f7daa1b68e40098bc75b1bb1c2bdc095f32b202a6f"
+    },
+    {
+      "path": "evidence/pack_route_43_0.log",
+      "bytes": 9016,
+      "sha256": "abb588ad9b59be6dad10545ac01dfdc1e5cfa8da5c05927b31a2e26f9666f10c"
+    },
+    {
+      "path": "evidence/pack_route_43_1.log",
+      "bytes": 8970,
+      "sha256": "c52741dff9f2584786061aee15f4a9d9b04b1d6546ba07a165364fba9af4c4d0"
+    },
+    {
+      "path": "evidence/pack_route_43_2.log",
+      "bytes": 8946,
+      "sha256": "997f2390676c49c4980930f7daa1b68e40098bc75b1bb1c2bdc095f32b202a6f"
+    },
+    {
+      "path": "evidence/rebuild.log",
+      "bytes": 424,
+      "sha256": "db77420d42de70be83b08fb51042705662392b1adef9ab9e7c7d8bbf828618a8"
+    },
+    {
+      "path": "evidence/rebuild_inventory.log",
+      "bytes": 1381,
+      "sha256": "fe4001e50f4c4a639ca5929c42687fa50bad947104e3bfa9bb8e3ffea5c598ed"
+    },
+    {
+      "path": "evidence/rebuild_route.log",
+      "bytes": 9016,
+      "sha256": "abb588ad9b59be6dad10545ac01dfdc1e5cfa8da5c05927b31a2e26f9666f10c"
+    },
+    {
+      "path": "evidence/smoke.log",
+      "bytes": 73,
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e"
+    },
+    {
+      "path": "evidence/stage.log",
+      "bytes": 190,
+      "sha256": "4f547da60976ab3ecf1760dd5675219427e841ee6bae171ba08e0db7fd78db64"
+    },
+    {
+      "path": "evidence/stage_negative.log",
+      "bytes": 137,
+      "sha256": "a771e45f48bb2c197f8027881c98536d1f2a9de96926007f5c42e4bacd180df1"
+    },
+    {
+      "path": "evidence/standalone_export.log",
+      "bytes": 1233,
+      "sha256": "efc0de100747f76ac12363ca86cc41e0b2e3f1bfa6c8615b1d3484d2f2f1c724"
+    },
+    {
+      "path": "export_presets.cfg",
+      "bytes": 648,
+      "sha256": "c3dec80b348dd2b6105d09561e39f0678a81427e84bd5063b529e7fb154eaacc"
+    },
+    {
+      "path": "pack_inventory_probe.gd",
+      "bytes": 1900,
+      "sha256": "b7727e7f78498d894d149554e8a71c8add109860dd0f4d387dcce0274db182ee"
+    },
+    {
+      "path": "route_probe.gd",
+      "bytes": 15917,
+      "sha256": "bbace36aba88ab7bf2c1855fa1221cd9f97d6d059107cc1eb8cdcbad3e93c329"
+    },
+    {
+      "path": "runtime_allowlist.json",
+      "bytes": 1760,
+      "sha256": "bd9ccb895281d29d3d2a49ba5e59a33fbd7220e1b44d3ed5d197427a42fe102c"
+    },
+    {
+      "path": "stage_private.py",
+      "bytes": 5802,
+      "sha256": "6cf5871a447fb5ae754fbdb83e99f5fd7a729863404beb5343c5c1aa4c9088b3"
+    }
+  ]
+}

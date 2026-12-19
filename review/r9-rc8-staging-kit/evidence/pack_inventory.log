@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS: legacy reference absent: res://assets/knight_crouching.png
+PASS: legacy reference absent: res://assets/knight_standing.png
+PASS: legacy reference absent: res://assets/knight_transition_compress.png
+PASS: legacy reference absent: res://assets/knight_transition_compress_s19_trial.png
+PASS: legacy reference absent: res://assets/knight_transition_compress_s20_narrow.png
+PASS: legacy reference absent: res://assets/knight_transition_compress_s22_trial.png
+PASS: legacy reference absent: res://assets/knight_transition_settle.png
+PASS: legacy reference absent: res://assets/knight_transition_settle_s21_trial.png
+PASS: legacy reference absent: res://assets/knight_transition_settle_s22_trial.png
+PASS: legacy reference absent: res://assets/s24/profile_A_8x64x128.png
+PASS: legacy reference absent: res://assets/s24/profile_A_atlas_review.png
+PASS: candidate texture loaded: res://rc7/assets/standing.png
+PASS: candidate texture loaded: res://rc7/assets/settling.png
+PASS: candidate texture loaded: res://rc7/assets/compression.png
+PASS: candidate texture loaded: res://rc7/assets/crouching.png
+PASS: RC7 duplicate overlay absent
+PASS: route QA script not included
+PASS: quality QA script not included
+PASS: entry scene set
+PASS: isolated user-data namespace
+RC8_PACK_INVENTORY_RESULT checks=20 failures=0

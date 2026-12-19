@@ -1,0 +1,3 @@
+8fcd98d4a35a8748b4cdc6938a14121e06e399ce611818bba158bb0da45d7eb8  /workspace/scratch/2fc5b4af702e/RC8_repro_build/Starfounding_Knightwander_RC8.pck
+Private pack built and headless tested; not a standalone executable or public release.
+Launch from desktop: /workspace/scratch/2fc5b4af702e/engine/Godot_v4.7.2-stable_linux.x86_64 --main-pack "/workspace/scratch/2fc5b4af702e/RC8_repro_build/Starfounding_Knightwander_RC8.pck"

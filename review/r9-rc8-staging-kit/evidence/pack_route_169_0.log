@@ -1,0 +1,175 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS: actual Q selects requested quality mode
+PASS: actual U selects mute for flat route
+PASS: native spawn
+PASS: new six strata and original four retained
+PASS: original camera ownership
+PASS: actual standing texture is candidate
+PASS: single inherited pose overlay visible
+PASS: legacy textures unavailable
+PASS: private project namespace
+PASS: HUD fit 01_spawn: MOON GATE
+PASS: HUD fit 01_spawn: Stars 0/18  |  Seals 0/3  |  Guardians 0/3  |  Health 3/3  |  Score 0
+PASS: HUD fit 01_spawn: Next star right
+PASS: HUD fit 01_spawn: K casts a star bolt. Dispel each guardian before its shrine.
+PASS: HUD fit 01_spawn: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 01_spawn: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 01_spawn: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 01_spawn
+PASS: actor collider contained at 01_spawn
+PASS: actor clear of HUD at 01_spawn
+PASS: nominal camera scale at 01_spawn
+PASS: remote E refused
+PASS: walk first approach
+PASS: first ground star
+PASS: crouch one
+PASS: first arch interior
+PASS: actual crouching texture is candidate
+PASS: HUD fit 02_low_arch: MOON GATE
+PASS: HUD fit 02_low_arch: Stars 2/18  |  Seals 0/3  |  Guardians 0/3  |  Health 3/3  |  Score 20
+PASS: HUD fit 02_low_arch: High star right • Space jump
+PASS: HUD fit 02_low_arch: Star recovered.
+PASS: HUD fit 02_low_arch: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 02_low_arch: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 02_low_arch: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 02_low_arch
+PASS: actor collider contained at 02_low_arch
+PASS: actor clear of HUD at 02_low_arch
+PASS: nominal camera scale at 02_low_arch
+PASS: first arch traversed
+PASS: first arch star
+PASS: first jump approach
+PASS: first elevated mark not gained on ground
+PASS: HUD fit 03_jump: MOON GATE
+PASS: HUD fit 03_jump: Stars 2/18  |  Seals 0/3  |  Guardians 0/3  |  Health 3/3  |  Score 20
+PASS: HUD fit 03_jump: High star nearby • Space jump
+PASS: HUD fit 03_jump: Star recovered.
+PASS: HUD fit 03_jump: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 03_jump: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 03_jump: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 03_jump
+PASS: actor collider contained at 03_jump
+PASS: actor clear of HUD at 03_jump
+PASS: nominal camera scale at 03_jump
+PASS: jump first air star
+PASS: first air star contact
+PASS: first guardian casting approach
+PASS: HUD fit 04_star_bolt: MOON GATE
+PASS: HUD fit 04_star_bolt: Stars 3/18  |  Seals 0/3  |  Guardians 0/3  |  Health 3/3  |  Score 30
+PASS: HUD fit 04_star_bolt: Next star right
+PASS: HUD fit 04_star_bolt: Star recovered.
+PASS: HUD fit 04_star_bolt: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 04_star_bolt: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 04_star_bolt: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 04_star_bolt
+PASS: actor collider contained at 04_star_bolt
+PASS: actor clear of HUD at 04_star_bolt
+PASS: nominal camera scale at 04_star_bolt
+PASS: guardian 0 cast cooldown and echo protection
+PASS: guardian 0 two actual K projectiles
+PASS: guardian 0 dispelled by native swept casts
+PASS: guardian 0 reward exactly once
+PASS: guardian 0 defeated without contact damage
+PASS: first shrine approach
+PASS: district 0 six stars physically collected
+PASS: district 0 is next puzzle
+PASS: E opens nearby shrine 0
+PASS: HUD fit 05_constellation: MOON GATE
+PASS: HUD fit 05_constellation: Stars 6/18  |  Seals 0/3  |  Guardians 1/3  |  Health 3/3  |  Score 110
+PASS: HUD fit 05_constellation: Moon first, Star second, Sun last.    (0 / 3)
+PASS: HUD fit 05_constellation: 1 Sun    2 Star    3 Moon    •    Esc close
+PASS: HUD fit 05_constellation: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 05_constellation: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 05_constellation: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 05_constellation
+PASS: actor collider contained at 05_constellation
+PASS: actor clear of HUD at 05_constellation
+PASS: nominal camera scale at 05_constellation
+PASS: wrong symbol resets only puzzle 0
+PASS: three correct symbols solve shrine 0
+PASS: checkpoint follows solved shrine 0
+PASS: second jump approach
+PASS: second elevated mark not gained on ground
+PASS: jump second air star
+PASS: second air star contact
+PASS: second arch approach
+PASS: second arch traversed
+PASS: second arch star
+PASS: guardian 1 cast cooldown and echo protection
+PASS: guardian 1 two actual K projectiles
+PASS: guardian 1 dispelled by native swept casts
+PASS: guardian 1 reward exactly once
+PASS: guardian 1 defeated without contact damage
+PASS: cross original-to-reconstructed ground seam
+PASS: district 1 six stars physically collected
+PASS: district 1 is next puzzle
+PASS: E opens nearby shrine 1
+PASS: wrong symbol resets only puzzle 1
+PASS: three correct symbols solve shrine 1
+PASS: checkpoint follows solved shrine 1
+PASS: HUD fit 06_court_restored: ASTRAL OBSERVATORY
+PASS: HUD fit 06_court_restored: Stars 12/18  |  Seals 2/3  |  Guardians 2/3  |  Health 3/3  |  Score 420
+PASS: HUD fit 06_court_restored: Next star right
+PASS: HUD fit 06_court_restored: Constellation restored. Checkpoint set.
+PASS: HUD fit 06_court_restored: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 06_court_restored: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 06_court_restored: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 06_court_restored
+PASS: actor collider contained at 06_court_restored
+PASS: actor clear of HUD at 06_court_restored
+PASS: nominal camera scale at 06_court_restored
+PASS: third jump approach
+PASS: third elevated mark not gained on ground
+PASS: jump third air star
+PASS: third air star contact
+PASS: third arch approach
+PASS: third arch traversed
+PASS: third arch star
+PASS: fourth jump approach
+PASS: fourth elevated mark not gained on ground
+PASS: jump fourth air star
+PASS: fourth air star contact
+PASS: guardian 2 cast cooldown and echo protection
+PASS: guardian 2 two actual K projectiles
+PASS: guardian 2 dispelled by native swept casts
+PASS: guardian 2 reward exactly once
+PASS: guardian 2 defeated without contact damage
+PASS: final shrine approach
+PASS: district 2 six stars physically collected
+PASS: district 2 is next puzzle
+PASS: E opens nearby shrine 2
+PASS: wrong symbol resets only puzzle 2
+PASS: three correct symbols solve shrine 2
+PASS: checkpoint follows solved shrine 2
+PASS: HUD fit 07_expedition_complete: EXPEDITION COMPLETE
+PASS: HUD fit 07_expedition_complete: Stars 18/18  |  Seals 3/3  |  Guardians 3/3  |  Health 3/3  |  Score 630
+PASS: HUD fit 07_expedition_complete: All constellations restored. R replay, P save.
+PASS: HUD fit 07_expedition_complete: Expedition complete! Thank you for testing.
+PASS: HUD fit 07_expedition_complete: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: HUD fit 07_expedition_complete: P/L save/load   R replay   Esc close   M reduced motion
+PASS: HUD fit 07_expedition_complete: Q quality: Standard   |   U sound: on   |   Motion: standard
+PASS: protected viewport at 07_expedition_complete
+PASS: actor collider contained at 07_expedition_complete
+PASS: actor clear of HUD at 07_expedition_complete
+PASS: nominal camera scale at 07_expedition_complete
+PASS: complete three-shrine / three-guardian expedition and score
+PASS: completed shrine cannot award duplicate score
+PASS: inherited actor and pose geometry retained
+PASS: terminal HUD fits: EXPEDITION COMPLETE
+PASS: terminal HUD fits: Stars 18/18  |  Seals 3/3  |  Guardians 3/3  |  Health 3/3  |  Score 630
+PASS: terminal HUD fits: All constellations restored. R replay, P save.
+PASS: terminal HUD fits: This constellation is already restored.
+PASS: terminal HUD fits: A/D move   Ctrl crouch   Space jump   K cast   E shrine   I inventory
+PASS: gameplay observer count mark
+PASS: gameplay observer count cast
+PASS: gameplay observer count hit
+PASS: gameplay observer count dispel
+PASS: gameplay observer count shrine
+PASS: gameplay observer count hurt
+PASS: gameplay observer count recover
+PASS: quality light budget enforced throughout traversal
+PASS: cosmetic effect budget
+PASS: dummy/headless observation does not pretend to play audio
+PASS: audible cue dispatch intent coalesced, muted route no dispatch
+RC8_ROUTE_RESULT mode=0 peak_lights=4 peak_effects=3 dispatch=36 checks=172 failures=0 marks=18 seals=3 guardians=3 score=630 ticks=2294 pos=(5523.34, 449.9844)
