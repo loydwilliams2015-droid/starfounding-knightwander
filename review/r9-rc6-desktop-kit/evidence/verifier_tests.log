@@ -1,0 +1,23 @@
+test_crc_damage (__main__.GateTest.test_crc_damage) ... ok
+test_failed_route (__main__.GateTest.test_failed_route) ... ok
+test_hash_mismatch (__main__.GateTest.test_hash_mismatch) ... ok
+test_headless_rejected (__main__.GateTest.test_headless_rejected) ... ok
+test_incumbent (__main__.GateTest.test_incumbent) ... ok
+test_incumbent_tamper (__main__.GateTest.test_incumbent_tamper) ... ok
+test_integrity (__main__.GateTest.test_integrity) ... ok
+test_lights_budget (__main__.GateTest.test_lights_budget) ... ok
+test_missing_capture (__main__.GateTest.test_missing_capture) ... ok
+test_missing_milestone (__main__.GateTest.test_missing_milestone) ... ok
+test_profile_invalid_order (__main__.GateTest.test_profile_invalid_order) ... ok
+test_profile_missing (__main__.GateTest.test_profile_missing) ... ok
+test_profile_no_adapter (__main__.GateTest.test_profile_no_adapter) ... ok
+test_profile_wrong_count (__main__.GateTest.test_profile_wrong_count) ... ok
+test_unsafe_path (__main__.GateTest.test_unsafe_path) ... ok
+test_wrong_engine (__main__.GateTest.test_wrong_engine) ... ok
+test_wrong_ratio (__main__.GateTest.test_wrong_ratio) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.415s
+
+OK
+RC5: 100 exact ZIP members; 99 manifest hashes; CRC; SHA-256 verified

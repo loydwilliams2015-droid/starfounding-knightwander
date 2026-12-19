@@ -1,0 +1,97 @@
+{
+  "status": "private release handoff; graphical gate open",
+  "incumbent_native_assertions": 2635,
+  "validator_tests": 17,
+  "files": [
+    {
+      "path": "ASSET_RIGHTS_LEDGER.csv",
+      "sha256": "de20f54c4e712eb6450f7d2c1cdc47f84b972aac0e75705a323494600fc2c252",
+      "bytes": 6207
+    },
+    {
+      "path": "CHECK_GRAPHICS.sh",
+      "sha256": "51e908e09e5e2308ece6dad2ec516cb5a904a6054fb1f0e1c0f65b10624dfa73",
+      "bytes": 1407
+    },
+    {
+      "path": "PLAYTEST_CARD.md",
+      "sha256": "5940a0ea48889fe2e9ac791dfbd0d8a0e045ed4d91d49dce9910b0a37a3bc936",
+      "bytes": 1552
+    },
+    {
+      "path": "README.md",
+      "sha256": "17415fad8aea0b7e85e59408b865910ee505f55bb9223ca73f4423d686909326",
+      "bytes": 4668
+    },
+    {
+      "path": "RELEASE_HANDOFF.md",
+      "sha256": "dee661650acadd1f502779503fe22ee171eb44efc52748cb7fb5035bc0f73e20",
+      "bytes": 1258
+    },
+    {
+      "path": "RUN_RC6_DESKTOP.sh",
+      "sha256": "bbb34bba0b3d09bf30ae207d65787b60d3fe19dd9881a19aaaf5a32d289e5703",
+      "bytes": 970
+    },
+    {
+      "path": "SK_R9_REBUILD_RC5.zip",
+      "sha256": "c6b78819f9e4a8432bff7cf39f3ed6112b57aa3b3d7364ee35660c66f12e5de5",
+      "bytes": 512419
+    },
+    {
+      "path": "evidence/export_probe.log",
+      "sha256": "91259700a0f112516f257862d1c7d70986980d859604ecb4cd8dc525529d7b83",
+      "bytes": 82
+    },
+    {
+      "path": "evidence/graphics_preflight.log",
+      "sha256": "7160ef1043f0f3db5f44e0a0bfc899151236b6af298d37213097a21ac17d1628",
+      "bytes": 236
+    },
+    {
+      "path": "evidence/incumbent_regression.log",
+      "sha256": "c4ea5b08ae9e16d62dabd80987a9d1cd4f610fbacf9f2638ede00fda8995ec94",
+      "bytes": 131767
+    },
+    {
+      "path": "evidence/probe_headless.log",
+      "sha256": "8f9a40a8a3297fc779d90df65bebb679ec66a08483c4dfb7a7761a6d6e457d10",
+      "bytes": 143
+    },
+    {
+      "path": "evidence/verifier_tests.log",
+      "sha256": "da2dc81a0620565ae75f1bbedd273af5993adef5e605af19cc2466534f2739a4",
+      "bytes": 1308
+    },
+    {
+      "path": "evidence/wrapper_gate.log",
+      "sha256": "7160ef1043f0f3db5f44e0a0bfc899151236b6af298d37213097a21ac17d1628",
+      "bytes": 236
+    },
+    {
+      "path": "probe/probe.gd",
+      "sha256": "8ea7050db840421fd37fe60b57823443966ef164d103913eece1b78a10fddd56",
+      "bytes": 1590
+    },
+    {
+      "path": "probe/project.godot",
+      "sha256": "d4d3b185bcf0b00f3ddd1f999fd29db5570d538ebcf9e1712996083c8498c4bd",
+      "bytes": 204
+    },
+    {
+      "path": "test_verifier.py",
+      "sha256": "186ecaa29b4832b4f923b86c593b93bd905a1f87373c18ea29a2cbcd15073ae5",
+      "bytes": 5158
+    },
+    {
+      "path": "verify_desktop_evidence.py",
+      "sha256": "5fffb0ae4430fcf0d6a512d87f676a0df76f7bb947a78ebf6c9bfba7c42f748b",
+      "bytes": 5200
+    },
+    {
+      "path": "verify_incumbent.py",
+      "sha256": "b9c1d7802bb747b9933e1783979d960ea3628f681b4239778ae390639b9bb8aa",
+      "bytes": 1185
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+scope,path,sha256,bytes,disposition
+S33,assets/knight_crouching.png,85cbb4c053c39126ecdd461c4d09af0d852777c35e2a52aa54fc7fec56a3fbdc,963,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_standing.png,b5799a584018835953c57523466385f0203883d16aec2233dfd21cda6195ca17,995,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_compress.png,0591cf844f197a85921bc2ea47d25fbf6b69e2d418b796ba40dc757956a83d48,737,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_compress_s19_trial.png,43f692931adbee0407dfc4d3353ec1d1c5458a10f6dfe866c7331e05c7f73095,1204,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_compress_s20_narrow.png,6f9ab7d86cd46ce6022e8d1b464119f87b4c93313e0b3c9062a24c39534df5a7,1118,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_compress_s22_trial.png,2800d15c09f9cce619b525eacec9d3b607eaa74d7ecccae028167c05229eb6c6,1259,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_settle.png,41188e28472afc7e2aa73966eb3e289d724dfd24f9de190e2c6ffbadcaa02483,780,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_settle_s21_trial.png,fdc64e181a394b2ebf13490d386accca96be18d2178bf3f559ebb0dac55423d0,998,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/knight_transition_settle_s22_trial.png,f37348aa0c3a634157beaad27de43d6b7163df3d2f464fca9c33b7143050f088,1136,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/s24/profile_A_8x64x128.png,7f277841088613ca7228f2590da754caa27a9606b8474027446e5f5459d78bea,4493,BLOCKED: owner/source rights confirmation required; reference art not final
+S33,assets/s24/profile_A_atlas_review.png,83d9fda53ca08443c5a84b673563998496926f86a1f3e7757febaacec9535313,9377,BLOCKED: owner/source rights confirmation required; reference art not final
+RC5 overlay,rc0/assets/celestial_mark.svg,f130dbcb71f03a2c622cee29c3f3bd092d19363573ec05f9e7e2c3c9a9fde5ed,445,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc1/assets/constellation.svg,0dfe9df22ed00d6c195c1bc92c5e3c3e7eddc241b4b24daf16f0d6005e822a0f,1596,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc1/assets/seal_complete.svg,16c5eae3bddc4a830552347915f9346bdfd10cb5f9bac08caa7612882031fb8a,1338,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc1/assets/seal_discovery.svg,30b6a100c88dc8253d0ee61f39602027cb428611a76d231c294ce666483d0b4f,1262,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc3/assets/guardian.svg,c43600d86bfb55fed1ca36451d4a393456b1d1dbd843fdaf011ba01922a9df59,705,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc3/assets/guardian_dormant.svg,fdcc57a61033b626fba91d07e864942b850aabf8c2b826b6e8a9f6d4f6454df1,405,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc3/assets/star_bolt.svg,34ee5a5d1ef63362fe6c22cab14787769b765f86c90275f1036ec520f8092ce7,351,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/ambience.wav,e9407f362fa8e2ad3a68a41b680d6e380fafab50b4bbd27f5b3494431e6cbb1d,176444,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/cast.wav,e775852bc487ff66f69a614fc0013724519f164e1e45b4e42d76d6e8cb876c6c,9304,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/dispel.wav,af5a98e109f3b6f6e48cf20bbcf76e4626868ee4c1b0458f2bcc9ae23bce2004,21212,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/hit.wav,ac31e9320180bc9571fb71ead159ffe31f19fd0edb5eef9a3ea8c806998b1dce,7100,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/hurt.wav,01e0bb0bd51dfae42c0554c8b64dd0a4fb84b21a57d9920838596d8e774d6f3f,10628,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/mark.wav,cad5e0da4cf37550fe526cecd00657b0f3daf4e95775c64dd25281feb3867948,14156,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/masonry_diffuse.png,4d3c96e77ee3bf4596a5e0d88538b1462c0f8501413037c37b4a85042c7d0dce,138968,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/masonry_normal.png,0b77d0c586518f4993bd69348227c1a20c9eda7c233abf74502bc5aab238c1e4,10964,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/recover.wav,6c657bf0f567bac63db91be82de43631e7c5eece02e18c0941257a018584e686,18566,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rc4/assets/shrine.wav,889e0c0ad2ae36d49231e0f9959ebbe96988279cafa8a512f3dd88d3780d2612,27386,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rebuild/assets/celestial_mark.svg,f130dbcb71f03a2c622cee29c3f3bd092d19363573ec05f9e7e2c3c9a9fde5ed,445,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rebuild/assets/constellation.svg,0dfe9df22ed00d6c195c1bc92c5e3c3e7eddc241b4b24daf16f0d6005e822a0f,1596,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rebuild/assets/seal_complete.svg,16c5eae3bddc4a830552347915f9346bdfd10cb5f9bac08caa7612882031fb8a,1338,REVIEW: candidate artwork or audio; confirm authorship/license before public export
+RC5 overlay,rebuild/assets/seal_discovery.svg,30b6a100c88dc8253d0ee61f39602027cb428611a76d231c294ce666483d0b4f,1262,REVIEW: candidate artwork or audio; confirm authorship/license before public export
