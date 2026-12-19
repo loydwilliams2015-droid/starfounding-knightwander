@@ -1,0 +1,10 @@
+{
+  "archive": "SK_R9_ART05_review_lab.zip",
+  "sha256": "a3950e3a4bfc43f1d81c13fffb163146fff73c6ced5d6d60994fdd2a7617eaa1",
+  "assets": {
+    "seal_discovery.svg": "30b6a100c88dc8253d0ee61f39602027cb428611a76d231c294ce666483d0b4f",
+    "seal_complete.svg": "16c5eae3bddc4a830552347915f9346bdfd10cb5f9bac08caa7612882031fb8a",
+    "constellation.svg": "0dfe9df22ed00d6c195c1bc92c5e3c3e7eddc241b4b24daf16f0d6005e822a0f"
+  },
+  "scope": "exact original ART05 candidate SVGs, review only, not approved for STAR07A"
+}
