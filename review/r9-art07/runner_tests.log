@@ -1,0 +1,19 @@
+test_absolute_rejected (__main__.ReviewTest.test_absolute_rejected) ... ok
+test_alternate_root_rejected (__main__.ReviewTest.test_alternate_root_rejected) ... ok
+test_bad_manifest_hash (__main__.ReviewTest.test_bad_manifest_hash) ... ok
+test_bad_manifest_size (__main__.ReviewTest.test_bad_manifest_size) ... ok
+test_correct_count (__main__.ReviewTest.test_correct_count) ... ok
+test_extra_member (__main__.ReviewTest.test_extra_member) ... ok
+test_failed_test_line (__main__.ReviewTest.test_failed_test_line) ... ok
+test_incomplete_count (__main__.ReviewTest.test_incomplete_count) ... ok
+test_last_count (__main__.ReviewTest.test_last_count) ... ok
+test_missing_count (__main__.ReviewTest.test_missing_count) ... ok
+test_missing_member (__main__.ReviewTest.test_missing_member) ... ok
+test_pin_rejects_modified_bytes (__main__.ReviewTest.test_pin_rejects_modified_bytes) ... ok
+test_traversal_rejected (__main__.ReviewTest.test_traversal_rejected) ... ok
+test_valid_extract (__main__.ReviewTest.test_valid_extract) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.016s
+
+OK

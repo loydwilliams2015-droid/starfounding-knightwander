@@ -1,0 +1,13 @@
+gate,canon,review action,acceptance evidence,status,reviewer notes
+ART07-G01,V01 silhouette,Inspect player and world silhouette in private game,22% nominal reference and protected framing where applicable,BLOCKED,
+ART07-G02,V02 chromatic identity,Review plum and aged gold with warm/cool transition,Human readable functional cues across regional color and reduced modes,OPEN,
+ART07-G03,V03 spatial depth,Inspect six semantic parallax layers and occlusion in actual game,Depth without essential-object or obstacle concealment,BLOCKED,
+ART07-G04,V04 surface fidelity,Compare shared masonry and pier height/normal maps,Readable detail at projected scale and visual comparison,OPEN,
+ART07-G05,V05 modular construction,Move review pier and verify visual caster alignment,No visible shadow drift; actual collision authored separately,OPEN,
+ART07-G06,V06 atmospheric lighting,Capture standard economy shadow-off and region midpoint,Protected semantic labels and visible local shadows,OPEN,
+ART07-G07,V07 kinetic expression,Observe carry borrow retarget and reduced-motion behavior,No visible seam or backlog; immediate confirmed HUD,OPEN,
+ART07-G08,V08 visual legibility,Check layouts at 4:3 16:9 and 21:9,No essential text clipping or conflicting cue,OPEN,
+ART07-G09,V09 environmental continuity,Reverse regional transition in fixture then actual route,No abrupt color jump or world-state mutation; game route separate,OPEN,
+ART07-G10,V10 computational economy,Compare 3 profile modes over 3 repeats,Raw P50 P95 P99 max and same renderer viewport; actual game profile remains separate,OPEN,
+ART07-G11,SK-D01.01 source sprite architecture,Preserve deferred state,No new player sprite standard,DEFERRED,
+ART07-G12,SK-D01.10 incumbent protection,Recover private STAR07A and inspect exact source,SHA verified and source-exact adapter plan; no merge,BLOCKED,

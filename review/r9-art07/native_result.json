@@ -1,0 +1,105 @@
+{
+  "stage": "ART07",
+  "native_state": "PASS",
+  "human_acceptance": "OPEN",
+  "production_integration": "BLOCKED: private incumbent unavailable",
+  "graphics_requested": false,
+  "labs": {
+    "reels": {
+      "pinned_archive_sha256": "64995392330b53e1ee360e757447b779205527be794299654f5e1c9c972821f8",
+      "manifest_members_verified": 52,
+      "import": {
+        "exit": 0,
+        "seconds": 8.04,
+        "log": "import.log",
+        "pass": true
+      },
+      "native_tests": {
+        "feedback_test.gd": {
+          "exit": 0,
+          "seconds": 0.286,
+          "log": "feedback_test.log",
+          "pass": true,
+          "expected_assertions": 46
+        },
+        "reel_test.gd": {
+          "exit": 0,
+          "seconds": 0.275,
+          "log": "reel_test.log",
+          "pass": true,
+          "expected_assertions": 176
+        }
+      },
+      "asset_test": {
+        "exit": 0,
+        "seconds": 0.867,
+        "log": "asset_test.log",
+        "pass": true
+      },
+      "smoke": {
+        "exit": 0,
+        "seconds": 0.306,
+        "log": "smoke.log",
+        "pass": true
+      },
+      "native_state": "PASS",
+      "graphics": {
+        "state": "OPEN"
+      },
+      "profile": {
+        "state": "OPEN"
+      }
+    },
+    "lighting": {
+      "pinned_archive_sha256": "ea120a147eeaa251de266f6961d60668a082b9ed434fa6a1e6b0d1dbef93bf9f",
+      "manifest_members_verified": 51,
+      "import": {
+        "exit": 0,
+        "seconds": 7.507,
+        "log": "import.log",
+        "pass": true
+      },
+      "native_tests": {
+        "light_test.gd": {
+          "exit": 0,
+          "seconds": 0.331,
+          "log": "light_test.log",
+          "pass": true,
+          "expected_assertions": 39
+        },
+        "shadow_region_test.gd": {
+          "exit": 0,
+          "seconds": 0.282,
+          "log": "shadow_region_test.log",
+          "pass": true,
+          "expected_assertions": 128
+        }
+      },
+      "asset_test": {
+        "exit": 0,
+        "seconds": 0.74,
+        "log": "asset_test.log",
+        "pass": true
+      },
+      "smoke": {
+        "exit": 0,
+        "seconds": 0.399,
+        "log": "smoke.log",
+        "pass": true
+      },
+      "native_state": "PASS",
+      "graphics": {
+        "state": "OPEN"
+      },
+      "profile": {
+        "state": "OPEN"
+      }
+    }
+  },
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "native_checks": {
+    "passed": 436,
+    "expected": 436
+  },
+  "input_archives_preserved": true
+}
