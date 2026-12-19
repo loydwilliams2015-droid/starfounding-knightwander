@@ -1,0 +1,97 @@
+{
+  "bundle_sha256": "cd88929b0a2615d51cd36587945b3b11acf325bff6ca7aed3efcace324615843",
+  "evidence_limit": "Internal consistency, not attestation of provenance or artistic acceptance.",
+  "graphical": {
+    "lighting": {
+      "captures_present": 0,
+      "expected": 7,
+      "missing": [
+        "west",
+        "shadow_off",
+        "economy",
+        "midpoint",
+        "east",
+        "reduced",
+        "pier_shifted"
+      ],
+      "problems": [],
+      "state": "OPEN"
+    },
+    "reels": {
+      "captures_present": 0,
+      "expected": 6,
+      "missing": [
+        "settled",
+        "carry",
+        "correction",
+        "reduced",
+        "classic",
+        "ultrawide"
+      ],
+      "problems": [],
+      "state": "OPEN"
+    }
+  },
+  "human": {
+    "decisions": {
+      "ART07-G01": "BLOCKED",
+      "ART07-G02": "OPEN",
+      "ART07-G03": "BLOCKED",
+      "ART07-G04": "OPEN",
+      "ART07-G05": "OPEN",
+      "ART07-G06": "OPEN",
+      "ART07-G07": "OPEN",
+      "ART07-G08": "OPEN",
+      "ART07-G09": "OPEN",
+      "ART07-G10": "OPEN",
+      "ART07-G11": "DEFERRED",
+      "ART07-G12": "BLOCKED"
+    },
+    "limits": "Self-reported; not independent playtest verification. Never promotes production.",
+    "reviewer_notes": {
+      "ART07-G01": "",
+      "ART07-G02": "",
+      "ART07-G03": "",
+      "ART07-G04": "",
+      "ART07-G05": "",
+      "ART07-G06": "",
+      "ART07-G07": "",
+      "ART07-G08": "",
+      "ART07-G09": "",
+      "ART07-G10": "",
+      "ART07-G11": "",
+      "ART07-G12": ""
+    },
+    "state": "HUMAN_DECLARATIONS_ONLY"
+  },
+  "integrity": "PASS",
+  "native": {
+    "assertions_verified_from_logs": 436,
+    "expected": 436,
+    "limits": "Log consistency, not a rerun of Godot on the submitting device.",
+    "problems": [],
+    "state": "PASS"
+  },
+  "production_integration": "BLOCKED: private STAR07A unavailable",
+  "profile": {
+    "expected": 9,
+    "limits": "Summary interval reports only; no raw frame trace or GPU-only timing. Authenticity of the submitting machine is not established by hashes.",
+    "missing": [
+      "profiles/economy_1.json",
+      "profiles/economy_2.json",
+      "profiles/economy_3.json",
+      "profiles/shadow_off_1.json",
+      "profiles/shadow_off_2.json",
+      "profiles/shadow_off_3.json",
+      "profiles/standard_1.json",
+      "profiles/standard_2.json",
+      "profiles/standard_3.json"
+    ],
+    "problems": [],
+    "state": "OPEN",
+    "valid_runs": 0
+  },
+  "reported_blocker": "No DISPLAY or WAYLAND_DISPLAY",
+  "schema": "SK-R9-ART07B-evidence-v1",
+  "source_sprite_architecture": "DEFERRED"
+}

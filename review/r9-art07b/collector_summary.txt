@@ -1,0 +1,9 @@
+Fresh collector invocation: --graphics-only (standard Godot 4.7.2 official ed1daf0bf)
+Native assertions: 436/436
+Requested graphics: BLOCKED — unavailable DISPLAY/WAYLAND_DISPLAY
+Collector exit: 1 (correct refusal; evidence return still created)
+Return evidence: 13 files plus manifest, integrity verified
+Independent verifier: native 436/436 consistent with logs; graphics OPEN; profile OPEN
+Return bundle SHA256:
+cd88929b0a2615d51cd36587945b3b11acf325bff6ca7aed3efcace324615843
+Strict graphical/profile completion guard: exit 2 on actual blocked return

@@ -1,0 +1,42 @@
+test_bad_inputs (__main__.EvidenceTests.test_bad_inputs) ... ok
+test_bundle_roundtrip (__main__.EvidenceTests.test_bundle_roundtrip) ... ok
+test_digest_tamper (__main__.EvidenceTests.test_digest_tamper) ... ok
+test_duplicate (__main__.EvidenceTests.test_duplicate) ... ok
+test_duplicate_json_keys (__main__.EvidenceTests.test_duplicate_json_keys) ... ok
+test_graphic_fabricated_pass (__main__.EvidenceTests.test_graphic_fabricated_pass) ... ok
+test_graphic_missing_is_open (__main__.EvidenceTests.test_graphic_missing_is_open) ... ok
+test_human_invalid_status (__main__.EvidenceTests.test_human_invalid_status) ... ok
+test_human_locked_gate (__main__.EvidenceTests.test_human_locked_gate) ... ok
+test_human_missing_notes (__main__.EvidenceTests.test_human_missing_notes) ... ok
+test_human_open (__main__.EvidenceTests.test_human_open) ... ok
+test_human_valid_notes (__main__.EvidenceTests.test_human_valid_notes) ... ok
+test_native_aggregate_mismatch (__main__.EvidenceTests.test_native_aggregate_mismatch) ... ok
+test_native_failure_log (__main__.EvidenceTests.test_native_failure_log) ... ok
+test_native_false_flag (__main__.EvidenceTests.test_native_false_flag) ... ok
+test_native_missing (__main__.EvidenceTests.test_native_missing) ... ok
+test_native_pass (__main__.EvidenceTests.test_native_pass) ... ok
+test_native_wrong_pin (__main__.EvidenceTests.test_native_wrong_pin) ... ok
+test_nonfinite_json (__main__.EvidenceTests.test_nonfinite_json) ... ok
+test_pack_does_not_overwrite (__main__.EvidenceTests.test_pack_does_not_overwrite) ... ok
+test_pack_partial (__main__.EvidenceTests.test_pack_partial) ... ok
+test_png_rejects_wrong_dimensions (__main__.EvidenceTests.test_png_rejects_wrong_dimensions) ... ok
+test_png_valid_dimensions (__main__.EvidenceTests.test_png_valid_dimensions) ... ok
+test_profile_boolean_invalid (__main__.EvidenceTests.test_profile_boolean_invalid) ... ok
+test_profile_different_adapter (__main__.EvidenceTests.test_profile_different_adapter) ... ok
+test_profile_duplicate_run (__main__.EvidenceTests.test_profile_duplicate_run) ... ok
+test_profile_missing_run (__main__.EvidenceTests.test_profile_missing_run) ... ok
+test_profile_mode_mismatch (__main__.EvidenceTests.test_profile_mode_mismatch) ... ok
+test_profile_nonfinite (__main__.EvidenceTests.test_profile_nonfinite) ... ok
+test_profile_open (__main__.EvidenceTests.test_profile_open) ... ok
+test_profile_percentile_order (__main__.EvidenceTests.test_profile_percentile_order) ... ok
+test_profile_positive_synthetic (__main__.EvidenceTests.test_profile_positive_synthetic) ... ok
+test_profile_wrong_median (__main__.EvidenceTests.test_profile_wrong_median) ... ok
+test_profile_zero (__main__.EvidenceTests.test_profile_zero) ... ok
+test_symlink (__main__.EvidenceTests.test_symlink) ... ok
+test_traversal (__main__.EvidenceTests.test_traversal) ... ok
+test_unexpected_member (__main__.EvidenceTests.test_unexpected_member) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.032s
+
+OK
