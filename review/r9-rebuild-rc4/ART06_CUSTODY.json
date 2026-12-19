@@ -1,0 +1,8 @@
+{
+  "source": "SK_R9_ART0634_shadow_region_lab original candidate material assets",
+  "scope": "byte-identical diffuse + normal; offline height map not bound or bundled",
+  "assets": {
+    "masonry_diffuse.png": "4d3c96e77ee3bf4596a5e0d88538b1462c0f8501413037c37b4a85042c7d0dce",
+    "masonry_normal.png": "0b77d0c586518f4993bd69348227c1a20c9eda7c233abf74502bc5aab238c1e4"
+  }
+}
