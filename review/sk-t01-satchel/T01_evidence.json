@@ -1,0 +1,130 @@
+{
+  "project": "Starfounding Knightwander",
+  "ledger": "SK-T01-D01",
+  "date": "2026-12-20",
+  "accepted_incumbent": {
+    "sha256": "06f10028da2732d7cae5bf47a7cf3be9ffd7b71adbd4dc3f469061f89ccbad79",
+    "owner_observation": "Enjoyable; screenshot shows score 767, stars left 0, relic discovered, village and native knight visible.",
+    "status": "owner accepted for production continuity; additional display modes and perf not separately certified"
+  },
+  "candidate": {
+    "sha256": "fb6eec9d3752de13094bca02cde76fffc811144729906240cda2fc32ce389141",
+    "archive_entries": 395,
+    "changed": [
+      "scripts/main.gd",
+      "scripts/ui_overlay.gd"
+    ],
+    "artwork_changes": 0,
+    "status": "automated pass, owner review pending"
+  },
+  "feature": "Existing I-key satchel shows current region star counts, checkpoint count and context-sensitive relic clue. No new authority, geometry, state persistence or controls.",
+  "verification": {
+    "static": "PASS",
+    "assets": "PASS",
+    "native": {
+      "r7_m05d_font_focus": "PASS",
+      "r7_m05c_ui_focus": "PASS",
+      "r7_m05b_pickup_focus": "PASS",
+      "r7_m05a_lamp_focus": "PASS",
+      "r7_m04d_fault_focus": "PASS",
+      "r7_m04c_efficiency_focus": "PASS",
+      "r7_m03h_home_focus": "PASS",
+      "r7_m03g_spacing_focus": "PASS",
+      "r7_m03f_lower_focus": "PASS",
+      "r7_m03e_completion_focus": "PASS",
+      "r7_m03d_interaction_focus": "PASS",
+      "r7_m03c_landing_focus": "PASS",
+      "r7_m03b_chain_focus": "PASS",
+      "r7_m03a_explorer_focus": "PASS",
+      "smoke": "PASS",
+      "art36_focus": "PASS",
+      "art37_focus": "PASS",
+      "art372_focus": "PASS",
+      "art373_focus": "PASS",
+      "art374_focus": "PASS",
+      "r6_m03_focus": "PASS",
+      "r6_m04_focus": "PASS",
+      "r6_m05_focus": "PASS",
+      "r7_m01b_art_focus": "PASS",
+      "r7_m01c_pair_focus": "PASS",
+      "r7_m01d_animation_focus": "PASS",
+      "r7_m01e_gait_focus": "PASS",
+      "r7_m01f_cast_focus": "PASS",
+      "r7_m01g_idle_focus": "PASS",
+      "r7_m01h_closeout_focus": "PASS",
+      "r7_m02e_environment_focus": "PASS",
+      "r7_m02d_ambient_focus": "PASS",
+      "r7_m02c_parallax_focus": "PASS",
+      "r7_m02b_architecture_focus": "PASS",
+      "r7_m02a_composition_focus": "PASS",
+      "r7_m01_scale_focus": "PASS"
+    },
+    "satchel": {
+      "checks": 21,
+      "failures": 0,
+      "notes": "Physical input and pickup tests, isolated presenter fixture phases, rollback and logical bounds. No graphical rendering."
+    },
+    "controls": {
+      "checks": 22,
+      "failures": 0,
+      "ten_sample_positions_and_textures_match_T00": true
+    },
+    "traversal": [
+      {
+        "label": "head_1_default",
+        "status": "PASS",
+        "ticks": 6000,
+        "saved": 42,
+        "stars": 42,
+        "score": 779,
+        "collection_tick": 4563,
+        "save_tick": 5299,
+        "resets": 0
+      },
+      {
+        "label": "head_2_pilot",
+        "status": "PASS",
+        "ticks": 6000,
+        "saved": 42,
+        "stars": 42,
+        "score": 779,
+        "collection_tick": 4563,
+        "save_tick": 5299,
+        "resets": 0
+      },
+      {
+        "label": "head_3_pilot",
+        "status": "PASS",
+        "ticks": 6000,
+        "saved": 42,
+        "stars": 42,
+        "score": 779,
+        "collection_tick": 4563,
+        "save_tick": 5299,
+        "resets": 0
+      },
+      {
+        "label": "head_4_default",
+        "status": "PASS",
+        "ticks": 6000,
+        "saved": 42,
+        "stars": 42,
+        "score": 779,
+        "collection_tick": 4563,
+        "save_tick": 5299,
+        "resets": 0
+      }
+    ]
+  },
+  "limits": [
+    "No new native desktop captures in this environment.",
+    "No new human review of T01.",
+    "No new enemy art, joints, swarm, geometry or historical placement patch integration.",
+    "SK-D01.01 deferred."
+  ],
+  "next": [
+    "Owner compares regular play with accepted T00 and opens satchel at different route/puzzle milestones.",
+    "Then isolate enemy graphical fidelity and platform joint treatment; preserve physical and interaction evidence.",
+    "Integrate swarm-or-puzzle enhancements in small tested passes."
+  ]
+}
