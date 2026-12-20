@@ -1,0 +1,34 @@
+{
+  "entries": 395,
+  "changed": [
+    "scripts/main.gd"
+  ],
+  "artwork_bytes_changed": false,
+  "selected_assets": [
+    {
+      "path": "assets/art2/frontier_near_forest.png",
+      "width": 960,
+      "height": 540,
+      "sha256": "79cda886b9515e2b3027aead795eeef8c245f1571db9e13aad59dbbb99b668c2"
+    },
+    {
+      "path": "assets/art2/frontier_panorama.png",
+      "width": 1620,
+      "height": 540,
+      "sha256": "9ff9a2a9646e5b7ee5d83d0f175bc1f34dc844538d97b91495d39055360ac0b5"
+    },
+    {
+      "path": "assets/r7_m01b/crouch_reference.png",
+      "width": 64,
+      "height": 128,
+      "sha256": "91d162496460db974eac51993a45537604288cea9a44e17cabc50d97d6024646"
+    },
+    {
+      "path": "assets/r7_m01c/standing_reference.png",
+      "width": 64,
+      "height": 128,
+      "sha256": "1ec8e6abce9d7f850788b32c47e678d87e3d28b35d890e7cdd9508d304ed6964"
+    }
+  ],
+  "exact_32x64_png_found": false
+}

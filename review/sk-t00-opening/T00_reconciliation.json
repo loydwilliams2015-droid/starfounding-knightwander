@@ -1,0 +1,2224 @@
+{
+  "schema_version": "1.0",
+  "project": "Starfounding Knightwander",
+  "date": "2026-12-20",
+  "ledger": "T00",
+  "dot_sprint": {
+    "scheduled_passes": 6,
+    "evidenced_passes": 6,
+    "scope": "historical QA and launch tools, no private game tests",
+    "historical_QA_reported": {
+      "route": {
+        "seeds": 300,
+        "passed": 1503,
+        "failed": 0
+      },
+      "placement": {
+        "original": {
+          "passed": 10,
+          "failed": 2
+        },
+        "proposed": {
+          "passed": 12,
+          "failed": 0
+        },
+        "failures": [
+          "stale evidence after directed edge change",
+          "stale evidence after ground collider change"
+        ]
+      },
+      "held_out": {
+        "routes": 48,
+        "assertions": 384,
+        "failed": 0,
+        "runs": 2
+      }
+    },
+    "independent_verification": "GitHub main, diagnostic and held-out refs verified; historical suites not rerun in this turn",
+    "diagnostic_sha256": "95f20d883abe7ff11192305b1218c545dada869843bbfdbc7dad37c3136118f4",
+    "refs": {
+      "diagnostic": "f1ef9a647ef5c3e31c7e6a2df3b4ee89ea7ca4e4",
+      "heldout": "0d9c206fa8f78e9d0f43e2253b8fddee70fa3b0c",
+      "main": "dfed621262c307aae3af91a7c10e1b2acc1aa19d"
+    }
+  },
+  "source_custody": {
+    "R7_M05E_sha256": "891e74838de075432f22d0a05ad5a46ef92de29a44de59fefe0d416681414559",
+    "ART36_sha256": "802ddbe084e2246939340c25f6415abb56e7170f3f5ebe5d8a283f1c796c8d0a",
+    "HUD_candidate_sha256": "06f10028da2732d7cae5bf47a7cf3be9ffd7b71adbd4dc3f469061f89ccbad79",
+    "asset_comparison": {
+      "entries": 395,
+      "changed": [
+        "scripts/main.gd"
+      ],
+      "artwork_bytes_changed": false,
+      "selected_assets": [
+        {
+          "path": "assets/art2/frontier_near_forest.png",
+          "width": 960,
+          "height": 540,
+          "sha256": "79cda886b9515e2b3027aead795eeef8c245f1571db9e13aad59dbbb99b668c2"
+        },
+        {
+          "path": "assets/art2/frontier_panorama.png",
+          "width": 1620,
+          "height": 540,
+          "sha256": "9ff9a2a9646e5b7ee5d83d0f175bc1f34dc844538d97b91495d39055360ac0b5"
+        },
+        {
+          "path": "assets/r7_m01b/crouch_reference.png",
+          "width": 64,
+          "height": 128,
+          "sha256": "91d162496460db974eac51993a45537604288cea9a44e17cabc50d97d6024646"
+        },
+        {
+          "path": "assets/r7_m01c/standing_reference.png",
+          "width": 64,
+          "height": 128,
+          "sha256": "1ec8e6abce9d7f850788b32c47e678d87e3d28b35d890e7cdd9508d304ed6964"
+        }
+      ],
+      "exact_32x64_png_found": false
+    }
+  },
+  "current_run": {
+    "engine": "4.7.2.stable.official.ed1daf0bf",
+    "launch_probe": {
+      "original": {
+        "version": 0,
+        "import": 0,
+        "headless_60_frames": 0,
+        "desktop": "not_tested_no_display"
+      },
+      "hud": {
+        "version": 0,
+        "import": 0,
+        "headless_60_frames": 0,
+        "desktop": "not_tested_no_display"
+      }
+    },
+    "opening": {
+      "distinct_input_cases": 18,
+      "builds": 3,
+      "repetitions_per_build": 2,
+      "counting": "18 input cases per build, paired comparisons and repeats are not new cases",
+      "original_HUD_trace_match": true,
+      "each_build_matches_repeat": true,
+      "results": {
+        "original": [
+          {
+            "apex_y": 448.425,
+            "case": "walk",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 193,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 448.425,
+            "case": "crouch",
+            "crossed": true,
+            "delay": 0,
+            "duck": true,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {},
+            "furthest_x": 386.755,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 0,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 1
+          },
+          {
+            "apex_y": 408.203,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 412.001892089844
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 211,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.059,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 375.897766113281
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 243,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.845,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 2,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 385.827209472656
+            },
+            "furthest_x": 124.399,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 235,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.278,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 375.897766113281
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 7,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.221,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 411.019470214844
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 231,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.077,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 398.984802246094
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 263,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.862,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 411.019470214844
+            },
+            "furthest_x": 124.325,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 252,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.296,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 398.984802246094
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 27,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.222,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 247,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.078,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 279,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.864,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.325,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 268,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.297,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 43,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.276,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 256,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.131,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 288,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.917,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 277,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.35,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 52,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          }
+        ],
+        "hud": [
+          {
+            "apex_y": 448.425,
+            "case": "walk",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 193,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 448.425,
+            "case": "crouch",
+            "crossed": true,
+            "delay": 0,
+            "duck": true,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {},
+            "furthest_x": 386.755,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 0,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 1
+          },
+          {
+            "apex_y": 408.203,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 412.001892089844
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 211,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.059,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 375.897766113281
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 243,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.845,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 2,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 385.827209472656
+            },
+            "furthest_x": 124.399,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 235,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.278,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 21,
+              "x": 124.325210571289,
+              "y": 375.897766113281
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 7,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.221,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 411.019470214844
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 231,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.077,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 398.984802246094
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 263,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.862,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 411.019470214844
+            },
+            "furthest_x": 124.325,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 252,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.296,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325263977051,
+              "y": 398.984802246094
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 27,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.222,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 247,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.078,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.325,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 279,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.864,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 124.325,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 268,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.297,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.325035095215,
+              "y": 436.441619873047
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 43,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.276,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.4,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 256,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.131,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 288,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.917,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 124.397,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 277,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.35,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                206.199996948242,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 19,
+              "x": 124.397117614746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 626.605,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 52,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          }
+        ],
+        "art36": [
+          {
+            "apex_y": 448.425,
+            "case": "walk",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.238914489746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 121.239,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 194,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 448.425,
+            "case": "crouch",
+            "crossed": true,
+            "delay": 0,
+            "duck": true,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {},
+            "furthest_x": 380.542,
+            "gap": 0,
+            "hold1": 0,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 0,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 1
+          },
+          {
+            "apex_y": 408.203,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 20,
+              "x": 121.175193786621,
+              "y": 410.714385986328
+            },
+            "furthest_x": 121.25,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 213,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.059,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 20,
+              "x": 121.175193786621,
+              "y": 377.017181396484
+            },
+            "furthest_x": 121.175,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 245,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.845,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 2,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 20,
+              "x": 121.175193786621,
+              "y": 386.982482910156
+            },
+            "furthest_x": 121.249,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 237,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.278,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 0,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 20,
+              "x": 121.175193786621,
+              "y": 377.017181396484
+            },
+            "furthest_x": 621.075,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 9,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.221,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175247192383,
+              "y": 412.370849609375
+            },
+            "furthest_x": 121.25,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 233,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.077,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175247192383,
+              "y": 402.743133544922
+            },
+            "furthest_x": 121.175,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 265,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.862,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175247192383,
+              "y": 412.370849609375
+            },
+            "furthest_x": 121.175,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 254,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.296,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 8,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175247192383,
+              "y": 402.743133544922
+            },
+            "furthest_x": 621.075,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 29,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.276,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175621032715,
+              "y": 442.364624023438
+            },
+            "furthest_x": 121.25,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 249,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.131,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175621032715,
+              "y": 442.364624023438
+            },
+            "furthest_x": 121.176,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 281,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.917,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175621032715,
+              "y": 442.364624023438
+            },
+            "furthest_x": 121.176,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 270,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.35,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 16,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 1,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.175621032715,
+              "y": 442.364624023438
+            },
+            "furthest_x": 621.075,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 45,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          },
+          {
+            "apex_y": 408.276,
+            "case": "single_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.238914489746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 121.25,
+            "gap": 0,
+            "hold1": 5,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 257,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 374.131,
+            "case": "single_held",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.238914489746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 121.239,
+            "gap": 0,
+            "hold1": 24,
+            "hold2": 0,
+            "landed_on_ledge": false,
+            "side_contacts": 289,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 383.917,
+            "case": "double_short",
+            "crossed": false,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.238914489746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 121.239,
+            "gap": 7,
+            "hold1": 5,
+            "hold2": 3,
+            "landed_on_ledge": false,
+            "side_contacts": 278,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 0
+          },
+          {
+            "apex_y": 321.35,
+            "case": "double_held",
+            "crossed": true,
+            "delay": 24,
+            "duck": false,
+            "first_ledge": {
+              "center": [
+                245.0,
+                415.0
+              ],
+              "size": [
+                212.5,
+                22.0
+              ]
+            },
+            "first_side": {
+              "crouching": false,
+              "jump_count": 0,
+              "normal": [
+                -1.0,
+                0.0
+              ],
+              "tick": 18,
+              "x": 121.238914489746,
+              "y": 448.497955322266
+            },
+            "furthest_x": 621.075,
+            "gap": 2,
+            "hold1": 20,
+            "hold2": 19,
+            "landed_on_ledge": true,
+            "side_contacts": 53,
+            "standing": [
+              35.0,
+              67.0
+            ],
+            "stars": 4
+          }
+        ]
+      },
+      "ground_top": 482,
+      "ledge_top": 404,
+      "ledge_bottom": 426,
+      "underpass_clearance": 56,
+      "standing_height": 67,
+      "crouched_height": 37.52
+    }
+  },
+  "prior_workspace_verified_results": {
+    "source": "prior turn retry/native.log and retry/abba/summary.json",
+    "native_passed": 36,
+    "native_failed": 0,
+    "paired_control_checks_per_build": 22,
+    "full_traversal_runs": 4,
+    "stars_saved_each": 42,
+    "score_each": 779,
+    "resets_each": 0
+  },
+  "decisions": {
+    "production_changes_this_turn": 0,
+    "private_art_changes": 0,
+    "historic_placement_patch_integrated": false,
+    "SK_D01_01": "deferred",
+    "T00": "open, no graphical launch or owner review",
+    "T01_to_T06": "unchanged",
+    "public_demo": "not certified"
+  },
+  "next": [
+    "Run graphical diagnostic and capture paired native frames on owner workstation. Inspect original village and knight and same gameplay route.",
+    "Manually try held S+D underpass and held double jump. Consider a contextual route cue or local geometry comparison only after visual and gameplay review.",
+    "Evaluate historical placement gate only with actual physical collision witnesses after T00 passes.",
+    "Retain enemy and animated joint restoration as outstanding tasks."
+  ]
+}
